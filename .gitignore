@@ -1,0 +1,13 @@
+# File konfigurasi editor & sistem
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Log error PHP/Apache lokal
+*.log
+error_log
+
+# File backup sementara
+*.bak
+*.tmp
